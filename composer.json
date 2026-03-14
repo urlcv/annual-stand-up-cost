@@ -1,0 +1,37 @@
+{
+    "name": "urlcv/annual-stand-up-cost",
+    "description": "Estimate total yearly cost of daily stand-ups: attendees × duration × salary × 48 weeks. Frontend-only tool at urlcv.com.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["stand-up", "meetings", "cost", "salary", "productivity", "agile"],
+    "homepage": "https://urlcv.com/tools/annual-stand-up-cost",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\AnnualStandUpCost\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\AnnualStandUpCost\\Laravel\\AnnualStandUpCostCalculatorServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
